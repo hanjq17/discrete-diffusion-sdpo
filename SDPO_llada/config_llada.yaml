@@ -18,13 +18,13 @@ hub_model_id: llada-exps
 learning_rate: 1.0e-06
 log_level: info
 logging_steps: 5
-loss_type: ours
+loss_type: ours  # or ours_pairwise
 lr_scheduler_type: cosine
 max_length: 2048
 max_prompt_length: 1800
 model_name_or_path: GSAI-ML/LLaDA-8B-Instruct
 model_type: diffusion
-num_responses_to_keep: 2
+num_responses_to_keep: 2  # 4
 num_train_epochs: 2
 optim: adamw_torch
 output_dir: outputs/llada-instruct-sweep1

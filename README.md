@@ -2,7 +2,7 @@
   
 # [ICLR 2026] Discrete Diffusion Trajectory Alignment via Stepwise Decomposition
 
-Jiaqi Han*$^1$, Austin Wang*$^2$, Minkai Xu $^1$, Wenda Chu $^2$, Meihua Dang $^1$, Haotian Ye $^1$, Huayu Chen $^3$, Yisong Yue $^2$, Stefano Ermon $^1$
+Jiaqi Han* $^1$, Austin Wang* $^2$, Minkai Xu $^1$, Wenda Chu $^2$, Meihua Dang $^1$, Haotian Ye $^1$, Huayu Chen $^3$, Yisong Yue $^2$, Stefano Ermon $^1$
 
 **$^1$ Stanford University**  **$^2$ Caltech**  **$^3$ Tsinghua University**
 
